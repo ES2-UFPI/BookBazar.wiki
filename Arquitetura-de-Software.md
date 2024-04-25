@@ -30,7 +30,6 @@ Em um sistema de compra e venda de livros, o padrão Proxy é um padrão estrutu
 O padrão Observer será utilizado para implementar a funcionalidades para notificar a mudanças no status do pedido ou atualizações de estoque. Por exemplo, quando um livro foi vendido, o sistema pode notificar o usuário desta venda finalizada, ou seja, o observer reage a mudança sempre que a quantidade de um livro anunciado daquele usuário altera-se.
 
 ## Diagrama de Implementação
-### Diagrama de Classe Geral
 
 ![classe](https://github.com/ES2-UFPI/BookBazar/assets/146756486/43eb4a9c-f951-43ad-8a00-048788f6a003)
 
