@@ -2,7 +2,7 @@
 
 ![image](https://github.com/ES2-UFPI/BookBazar/assets/146756486/b73124b3-7773-434d-9713-e330a0ee0b85)
 
-O sistema BookBazar segue o padrão de arquitetura em camadas: apresentação, negócio e dados. Dessa forma, cada camada disponibiliza um conjunto de serviços, no qual fornece para a camada superior e cada nível não conhece os detalhes de implementação da outra camada.
+O sistema BookBazar segue o padrão de arquitetura em camadas: apresentação, negócio e dados. Dessa forma, cada camada disponibiliza um conjunto de serviços, na qual fornece para a camada superior e cada nível não conhece os detalhes de implementação da outra camada.
 
 Na camada de apresentação terá a interface do sistema, pelo qual o usuário poderá visualizar os anúncios dos livros, iniciar e acompanhar o processo de compra, consultar histórico de compra e venda e realizar o gerenciamento da conta do usuário. 
 
@@ -12,7 +12,7 @@ Na camada de dados é onde os dados são armazenados e gerenciados. Ela fornece 
 
 # Detalhamento dos Módulos
 ## Camada de Apresentação
-A camada de apresentação possuirá duas telas de suma importância para o projeto tela principal e tela de visualização de anúncio. Não necessariamente todas as funcionalidades poderão ser visualizadas nas respectivas telas citadas da aplicação, mas a partir delas conseguiremos alcançar todas as funcionalidades descritas nos parágrafos a seguir.
+A camada de apresentação possuirá duas telas de suma importância para o projeto: tela principal e tela de visualização de anúncio. Não necessariamente todas as funcionalidades poderão ser visualizadas nas respectivas telas citadas da aplicação, mas a partir delas conseguiremos alcançar todas as funcionalidades descritas nos parágrafos a seguir.
 
 Tela principal, contém a funcionalidade de visualização de perfil de usuário logado, consultar histórico de compra e venda de livros, realizar a listagem de livros com filtros, visualização de todos os anúncios disponíveis e será possível adicionar anúncio.
 
@@ -25,9 +25,9 @@ A camada de negócio fornece serviços para a camada de apresentação fazendo t
 A camada de dados é responsável por armazenar todos os dados da aplicação do BookBazar, dados como: usuário, anúncio de livros, status de transações de compra de livros.
 
 ## Padrões de Projeto
-O padrão Proxy é um padrão estrutural que permite controlar o acesso a um objeto, atuando como um intermediário entre o cliente e o objeto real. Por exemplo, o Proxy de autenticação pode ser usado para validar as credenciais do usuário antes de permitir o acesso aos recursos do sistema.
+O Proxy é um padrão estrutural que permite controlar o acesso a um objeto, atuando como um intermediário entre o cliente e o objeto real. Por exemplo, o Proxy de autenticação pode ser usado para validar as credenciais do usuário antes de permitir o acesso aos recursos do sistema.
 
-O padrão Observer será utilizado para implementar a funcionalidade para notificar a mudança no status do anúncio. Por exemplo, quando um livro for vendido, o sistema pode notificar o usuário desta venda finalizada, ou seja, o Observer reage a mudança sempre que a quantidade de um livro anunciado daquele usuário for alterada.
+O Observer é um padrãoo comportamental que será utilizado para implementar a funcionalidade para notificar a mudança no status do anúncio. Por exemplo, quando um livro for vendido, o sistema pode notificar o usuário desta venda finalizada, ou seja, o Observer reage a mudança sempre que a quantidade de um livro anunciado daquele usuário for alterada.
 
 ## Diagrama de Implementação
 
