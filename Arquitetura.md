@@ -10,4 +10,4 @@ Serão utilizadas as seguintes tecnologias para implementação do projeto:
 * Back-end: Django
 * Banco de dados: MySQL
 
-Além disso, será utilizada a Amazon Web Services (AWS) para hospedagem do back-end e do banco de dados.
+Além disso, será utilizado o Expo para execução do aplicativo front-end e a Amazon Web Services (AWS) para hospedagem do back-end e do banco de dados.
