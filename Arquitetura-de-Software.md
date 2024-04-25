@@ -16,7 +16,7 @@ A camada de apresentação possuirá duas telas de suma importância para o proj
 
 Tela principal, contém a funcionalidade de visualização de perfil de usuário logado, consultar histórico de compra e venda de livros, realizar a listagem de livros com filtros, visualização de todos os anúncios disponíveis e será possível adicionar anúncio.
 
-Tela de visualização de anúncio com seção de comentários e compra de produto com chat entre usuários, contém a funcionalidade de visualizar o anúncio em detalhes com seus respectivos comentários e com a possibilidade de compra o livro anunciado e realizar o início de chat entre usuários que participam da transação finalizada.
+Tela de visualização de anúncio com seção de comentários e compra de produto com chat entre usuários, contém a funcionalidade de visualizar o anúncio em detalhes com seus respectivos comentários e com a possibilidade de comprar o livro anunciado e realizar o início de chat entre usuários que participam da transação finalizada.
 
 ## Camada de Negócio
 A camada de negócio fornece serviços para a camada de apresentação fazendo todas as validações e autenticação necessária dos dados, como: autenticação de usuário, transações entre usuários, anúncio de livros, ou seja, aplicando as regras de negócio e solicita o armazenamento na camada de dados.
@@ -25,9 +25,9 @@ A camada de negócio fornece serviços para a camada de apresentação fazendo t
 A camada de dados é responsável por armazenar todos os dados da aplicação do BookBazar, dados como: usuário, anúncio de livros, status de transações de compra de livros.
 
 ## Padrões de Projeto
-Em um sistema de compra e venda de livros, o padrão Proxy é um padrão estrutural que permite controlar o acesso a um objeto, atuando como um intermediário entre o cliente e o objeto real. Por exemplo, o Proxy de autenticação pode ser usado para validar as credenciais do usuário antes de permitir o acesso aos recursos do sistema.
+O padrão Proxy é um padrão estrutural que permite controlar o acesso a um objeto, atuando como um intermediário entre o cliente e o objeto real. Por exemplo, o Proxy de autenticação pode ser usado para validar as credenciais do usuário antes de permitir o acesso aos recursos do sistema.
 
-O padrão Observer será utilizado para implementar a funcionalidades para notificar a mudanças no status do pedido ou atualizações de estoque. Por exemplo, quando um livro foi vendido, o sistema pode notificar o usuário desta venda finalizada, ou seja, o observer reage a mudança sempre que a quantidade de um livro anunciado daquele usuário altera-se.
+O padrão Observer será utilizado para implementar a funcionalidade para notificar a mudança no status do anúncio. Por exemplo, quando um livro for vendido, o sistema pode notificar o usuário desta venda finalizada, ou seja, o Observer reage a mudança sempre que a quantidade de um livro anunciado daquele usuário for alterada.
 
 ## Diagrama de Implementação
 
