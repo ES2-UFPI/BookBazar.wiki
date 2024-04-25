@@ -3,7 +3,7 @@
 # Detalhamento dos Módulos
 --conteúdo--
 # Diagrama de Implantação
-O Cliente da aplicação mobile irá se comunicar por meio de requisições com o servidor (REST API) armazenado em nuvem, e o servidor se comunicará com o banco de dados, que também está armazenado em nuvem, porém em uma instância separada. Dessa forma, cada camada da aplicação pode ser alterada sem que isso afete diretamente as outras.  
+O Cliente da aplicação mobile irá se comunicar por meio de requisições com o servidor (REST API) armazenado em nuvem, e o servidor se comunicará com o banco de dados, que também estará armazenado em nuvem, porém em uma instância separada. Dessa forma, cada camada da aplicação pode ser alterada sem que isso afete diretamente as outras.  
 # Definição Tecnológica
 Serão utilizadas as seguintes tecnologias para implementação do projeto:
 * Front-end: React Native
