@@ -28,6 +28,46 @@ Django é um framework de desenvolvimento web em Python que simplifica a criaç�
 1. Após instalar o Python, abra o prompt de comando
 2. Digite o comando `python -m pip install Django==5.0.4`
 
+# Hello World em Django
+1. Abra o prompt de comando
+2. Navegue até o local onde está o espaço do Django
+3. Execute o comando `Scripts\activate.bat`
+4. Execute o comando `django-admin startproject nome_do_projeto`
+5. Navegue até o local do projeto
+6. Use o comando `python manage.py startapp nome_app`
+7. Acesse no Explorador de Arquivos o arquivo settings em nome_do_projeto/settings.py
+8. Procure a variável INSTALLED_APPS e adicione a seguinte str:<br>
+`INSTALLED_APPS = [`<br>
+  `"**nome_app**",`<br>
+  `'django.contrib.admin',`<br>
+  `...`<br>
+`]`
+9. Acesse no Explorador de Arquivos o arquivo views em nome_app/views.py
+10. Adicione a view:<br>
+`from django.shortcuts import render, HttpResponse`<br>
+`def index(request):`<br>
+  `return HttpResponse("Olá, Mundo!\nAquele abraço!")`
+11. Acesse no Explorador de Arquivos o arquivo urls em nome_do_projeto/urls.py
+12. Adicione os elementos:<br>
+`from django.urls import path, include`<br>
+`urlpatterns = [`<br>
+  `path('admin/', admin.site.urls),`<br>
+  `path("nome_app", include("nome_app.urls", namespace="nome_app"))`<br>
+`]`
+13. Crie o arquivo urls.py em nome_app
+14. Acesse no Explorador de Arquivos o arquivo urls nome_app/urls
+15. Adicione os elementos:<br>
+`from django.urls import path`<br>
+`from . import views`<br>
+`app_name = "nome_app"`<br>
+`urlpatterns = [`<br>
+  `path("/index", views.index, name="index")`<br>
+`]`
+16. Digite no terminal `python manage.py runserver`
+17. Copie e cole o link gerado no navegador e acrescente `/nome_app/index`<br>
+Exemplo: http://127.0.0.1:8000/Ola_Mundo/index
+
 # Vídeos
 1. [Preparando o ambiente de desenvolvimento React Native ](https://youtu.be/n0ffpmwpu6w)<br>
 2. [Preparando o ambiente de desenvolvimento Django](https://youtu.be/TUjI257fHxY?si=6_qz4JQZuZX-vCtk)
+3. [Hello Word em Django](https://www.youtube.com/watch?v=Ga4eVoJsA5o)
