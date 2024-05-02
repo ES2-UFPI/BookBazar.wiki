@@ -85,7 +85,7 @@ Passo 1: Configurar o Amazon RDS
 4. Configurações de Rede e Segurança:
   • Selecione a VPC adequada, geralmente a VPC padrão já serve.
   • Assegure-se de permitir acesso público se desejar conectar-se de fora da AWS.
-  • Configure o grupo de segurança para permitir conexões na porta 3306 (padrão do MySQL) do seu endereço IP ou de uma faixa de IPs.
+  • Configure o grupo de segurança para permitir conexões na porta 3306 (padrão do MySQL) do seu endereço IP.
 5. Revise as configurações e clique em “Criar banco de dados”.
   • Aguarde enquanto a instância é provisionada (isso pode levar alguns minutos).
 
@@ -110,6 +110,7 @@ Passo 2: Conectar usando MySQL Workbench
   • Selecione a conexão recém-criada na tela inicial do Workbench e clique em “Connect”.
 
 ## Vídeos
-1. [Preparando o ambiente de desenvolvimento React Native ](https://youtu.be/n0ffpmwpu6w)<br>
+1. [Preparando o ambiente de desenvolvimento React Native](https://youtu.be/n0ffpmwpu6w)<br>
 2. [Preparando o ambiente de desenvolvimento Django](https://youtu.be/TUjI257fHxY?si=6_qz4JQZuZX-vCtk)
 3. [Hello Word em Django](https://www.youtube.com/watch?v=Ga4eVoJsA5o)
+4. [Criando o banco de dados RDS MySQL na AWS com conexão no MySQL Workbench](https://drive.google.com/file/d/1z0yVBt8vxZh6TiOBqIp3aj_6GCQery0n/view?usp=sharing)
