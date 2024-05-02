@@ -74,40 +74,40 @@ AWS, ou Amazon Web Services, é uma plataforma de computação em nuvem oferecid
 ### Criando o banco de dados RDS MySQL na AWS com conexão no MySQL Workbench
 Passo 1: Configurar o Amazon RDS
 1. Faça login na AWS Management Console:
-  • Acesse o link https://aws.amazon.com/pt/ e faça login na sua conta.
+  - Acesse o link https://aws.amazon.com/pt/ e faça login na sua conta.
 2. Crie uma Instância do RDS:
-  • No Console, procure por RDS ou encontre o serviço em “Serviços”.
-  • Clique em “Criar banco de dados”.
-  • Escolha “Criação padrão” e selecione "MySQL" como opção.
-  • Escolha o modelo “Nível gratuito”.
+  - No Console, procure por RDS ou encontre o serviço em “Serviços”.
+  - Clique em “Criar banco de dados”.
+  - Escolha “Criação padrão” e selecione "MySQL" como opção.
+  - Escolha o modelo “Nível gratuito”.
 3. Especifique os detalhes da instância do DB:
-  • Defina o nome da instância, nome de usuário e senha do administrador.
+  - Defina o nome da instância, nome de usuário e senha do administrador.
 4. Configurações de Rede e Segurança:
-  • Selecione a VPC adequada, geralmente a VPC padrão já serve.
-  • Assegure-se de permitir acesso público se desejar conectar-se de fora da AWS.
-  • Configure o grupo de segurança para permitir conexões na porta 3306 (padrão do MySQL) do seu endereço IP.
+  - Selecione a VPC adequada, geralmente a VPC padrão já serve.
+  - Assegure-se de permitir acesso público se desejar conectar-se de fora da AWS.
+  - Configure o grupo de segurança para permitir conexões na porta 3306 (padrão do MySQL) do seu endereço IP.
 5. Revise as configurações e clique em “Criar banco de dados”.
-  • Aguarde enquanto a instância é provisionada (isso pode levar alguns minutos).
+  - Aguarde enquanto a instância é provisionada (isso pode levar alguns minutos).
 
 Passo 2: Conectar usando MySQL Workbench
 1. Obtenha o Endpoint do Banco de Dados e adicione a permissão de acesso:
-  • Uma vez que a instância esteja ativa, vá para o painel do RDS, selecione a instância de banco de dados.
-  • Anote o “Endpoint” e a “Porta” listados nas propriedades da instância.
-  • Clique em editar regras de entrada e adicione "Meu IP".
+  - Uma vez que a instância esteja ativa, vá para o painel do RDS, selecione a instância de banco de dados.
+  - Anote o “Endpoint” e a “Porta” listados nas propriedades da instância.
+  - Clique em editar regras de entrada e adicione "Meu IP".
 2. Abra o MySQL Workbench:
-  • Se você ainda não tem o MySQL Workbench instalado, instale pelo o link https://www.mysql.com/downloads/.
+  - Se você ainda não tem o MySQL Workbench instalado, instale pelo o link https://www.mysql.com/downloads/.
 3. Crie uma Nova Conexão:
-  • Clique no ícone “+” para adicionar uma nova conexão.
-  • No campo “Connection Name”, dê um nome à sua conexão.
-  • Em “Hostname”, insira o endpoint do seu banco de dados RDS.
-  • Em “Port”, insira a porta (geralmente 3306).
-  • Em “Username”, insira o nome de usuário que você configurou.
-  • Clique em “Store in Vault” para inserir e salvar sua senha.
+  - Clique no ícone “+” para adicionar uma nova conexão.
+  - No campo “Connection Name”, dê um nome à sua conexão.
+  - Em “Hostname”, insira o endpoint do seu banco de dados RDS.
+  - Em “Port”, insira a porta (geralmente 3306).
+  - Em “Username”, insira o nome de usuário que você configurou.
+  - Clique em “Store in Vault” para inserir e salvar sua senha.
 4. Teste e Conecte:
-  • Clique em “Test Connection” para verificar se todas as configurações estão corretas e se a conexão pode ser estabelecida.
-  • Se o teste for bem-sucedido, clique em “OK” para salvar a conexão.
+  - Clique em “Test Connection” para verificar se todas as configurações estão corretas e se a conexão pode ser estabelecida.
+  - Se o teste for bem-sucedido, clique em “OK” para salvar a conexão.
 5. Conecte-se ao Banco de Dados:
-  • Selecione a conexão recém-criada na tela inicial do Workbench e clique em “Connect”.
+  - Selecione a conexão recém-criada na tela inicial do Workbench e clique em “Connect”.
 
 ## Vídeos
 1. [Preparando o ambiente de desenvolvimento React Native](https://youtu.be/n0ffpmwpu6w)<br>
