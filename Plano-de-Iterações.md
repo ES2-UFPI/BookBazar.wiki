@@ -1,0 +1,62 @@
+# Atalhos
+
+# Histórico de revisões deste documento
+| Data | Versão | Descrição | Ator |
+| ---- | ------ | --------- | ---- |
+| 13/05/2024 | 0.1 | Sprint 1: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
+
+# 1º Iteração
+## Informações do Sprint
+| Descrição | Valor |
+| --------- | ----- |
+| Data de Início | 14/05/2024 |
+| Data de Término | 28/05/2024 |
+| Total de Pontos | 20 |
+| Duração | 14 dias |
+| Líder | [Lucas Lopes](https://github.com/ljmlopes) |
+
+## Papéis
+| Papel| Nome |
+| --------- | ----- |
+| Desenvolvedor e Avaliador | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) |
+| Desenvolvedor e Avaliador | [Kathelleen Pessoa](https://github.com/KathelleenV) |
+| Desenvolvedor e Avaliador | [Lucas Lopes](https://github.com/ljmlopes) |
+| Desenvolvedor e Avaliador | [Mário Filho](https://github.com/MarioGSF) |
+| Desenvolvedor e Avaliador | [Rafael Rebelo](https://github.com/Rafaelnlr88) |
+
+## História Planejada do Sprint
+| Backlog Item | Tarefa | Issues | Pontos | Responsável | Finalizada |
+| ------------ | ------ | ------ | ------ | ----------- | ---------- |
+| PB-1: Anunciar livro | Cadastrar livro |  | 4 | [Mário Filho](https://github.com/MarioGSF) | <ul><li>- [ ] Sim</li> |
+| PB-1: Anunciar livro | Persistência no banco de dados |  | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] Sim</li> |
+| PB-1: Anunciar livro | Tela de cadastrar livro |  | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
+| PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização |  | 8 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
+| PB-3: Pesquisar livro por filtros | Adicionar busca por filtros |  | 3 | [Mário Filho](https://github.com/MarioGSF) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Escolher anúncio |  | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Recuperação de dados do livro |  | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Tela de visualização de anúncio |  | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
+
+## Avaliação do Desempenho
+| Membros | Desempenho | Avaliação |
+| ------- | ---------- | --------- |
+| [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. | ... |
+| [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. | ... |
+| [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. | ... |
+| [Mário Filho](https://github.com/MarioGSF) | Executou com êxito as atividades propostas. | ... |
+| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Executou com êxito as atividades propostas. | ... |
+
+## Sprint Review
+### Planejado
+ - Anúncio de livro: Criar um anúncio de livro;
+ - Pesquisar livros por localização: Exibir livros de acordo com a localização do usuário;
+ - Pesquisar livros por filtros: Exibir livros de acordo com filtros;
+ - Visualização de anúncio: Visualizar página de anúncio do livro.
+
+### Implementado
+ - 
+
+## Sprint Retrospective
+### Problemas
+ - 
+### Ações
+ - 
