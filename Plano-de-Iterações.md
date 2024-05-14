@@ -28,14 +28,14 @@
 ## História Planejada do Sprint
 | Backlog Item | Tarefa | Issues | Pontos | Responsável | Finalizada |
 | ------------ | ------ | ------ | ------ | ----------- | ---------- |
-| PB-1: Anunciar livro | Criar anúncio do livro |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
-| PB-1: Anunciar livro | Persistência no banco de dados |  | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] Sim</li> |
-| PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização |  | 8 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
-| PB-3: Pesquisar livro por filtros | Adicionar busca por filtros |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
-| PB-4: Escolha de um anúncio | Escolher anúncio |  | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
-| PB-4: Escolha de um anúncio | Recuperação de dados do anúncio |  | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
-| PB-4: Escolha de um anúncio | Tela principal |  | 5 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
-| PB-4: Escolha de um anúncio | Tela de visualização de anúncio |  | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
+| PB-1: Anunciar livro | Criar anúncio do livro | [#2](https://github.com/ES2-UFPI/BookBazar/issues/2), [#3](https://github.com/ES2-UFPI/BookBazar/issues/3) | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
+| PB-1: Anunciar livro | Persistência no banco de dados | [#4](https://github.com/ES2-UFPI/BookBazar/issues/4) | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] Sim</li> |
+| PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização | [#5](https://github.com/ES2-UFPI/BookBazar/issues/5), [#6](https://github.com/ES2-UFPI/BookBazar/issues/6) | 8 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
+| PB-3: Pesquisar livro por filtros | Adicionar busca por filtros | [#7](https://github.com/ES2-UFPI/BookBazar/issues/7), [#8](https://github.com/ES2-UFPI/BookBazar/issues/8) | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Escolher anúncio | [#9](https://github.com/ES2-UFPI/BookBazar/issues/9) | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Recuperação de dados do anúncio | [#10](https://github.com/ES2-UFPI/BookBazar/issues/10) | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Tela principal | [#11](https://github.com/ES2-UFPI/BookBazar/issues/11) | 5 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Tela de visualização de anúncio | [#12](https://github.com/ES2-UFPI/BookBazar/issues/12) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
 
 ## Avaliação do Desempenho
 | Membros | Desempenho | Avaliação |
