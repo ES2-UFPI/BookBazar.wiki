@@ -28,7 +28,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Tarefa | Issues | Pontos | Responsável | Finalizada |
 | ------------ | ------ | ------ | ------ | ----------- | ---------- |
-| PB-1: Anunciar livro | Cadastrar livro |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
+| PB-1: Anunciar livro | Criar anúncio do livro |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
 | PB-1: Anunciar livro | Persistência no banco de dados |  | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] Sim</li> |
 | PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização |  | 8 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
 | PB-3: Pesquisar livro por filtros | Adicionar busca por filtros |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
