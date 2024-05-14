@@ -12,7 +12,7 @@
 | --------- | ----- |
 | Data de Início | 14/05/2024 |
 | Data de Término | 28/05/2024 |
-| Total de Pontos | 20 |
+| Total de Pontos | 30 |
 | Duração | 14 dias |
 | Líder | [Lucas Lopes](https://github.com/ljmlopes) |
 
@@ -28,13 +28,13 @@
 ## História Planejada do Sprint
 | Backlog Item | Tarefa | Issues | Pontos | Responsável | Finalizada |
 | ------------ | ------ | ------ | ------ | ----------- | ---------- |
-| PB-1: Anunciar livro | Cadastrar livro |  | 4 | [Mário Filho](https://github.com/MarioGSF) | <ul><li>- [ ] Sim</li> |
+| PB-1: Anunciar livro | Cadastrar livro |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
 | PB-1: Anunciar livro | Persistência no banco de dados |  | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] Sim</li> |
-| PB-1: Anunciar livro | Tela de cadastrar livro |  | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
 | PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização |  | 8 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
-| PB-3: Pesquisar livro por filtros | Adicionar busca por filtros |  | 3 | [Mário Filho](https://github.com/MarioGSF) | <ul><li>- [ ] Sim</li> |
+| PB-3: Pesquisar livro por filtros | Adicionar busca por filtros |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
 | PB-4: Escolha de um anúncio | Escolher anúncio |  | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
-| PB-4: Escolha de um anúncio | Recuperação de dados do livro |  | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Recuperação de dados do anúncio |  | 2 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | <ul><li>- [ ] Sim</li> |
+| PB-4: Escolha de um anúncio | Tela principal |  | 5 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] Sim</li> |
 | PB-4: Escolha de um anúncio | Tela de visualização de anúncio |  | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] Sim</li> |
 
 ## Avaliação do Desempenho
@@ -48,10 +48,11 @@
 
 ## Sprint Review
 ### Planejado
- - Anúncio de livro: Criar um anúncio de livro;
+ - Anúncio de livro: O usuário poderá realizar o anúncio de um livro, constando todas as informações pertinentes a respeito do livro;
+ - Anúncio de livro: Realizar a persistência no banco de dados; 
  - Pesquisar livros por localização: Exibir livros de acordo com a localização do usuário;
  - Pesquisar livros por filtros: Exibir livros de acordo com filtros;
- - Visualização de anúncio: Visualizar página de anúncio do livro.
+ - Escolha de um anúncio: Selecionar um livro e visualizar página de anúncio do livro escolhido.
 
 ### Implementado
  - 
