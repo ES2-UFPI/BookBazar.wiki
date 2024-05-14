@@ -1,11 +1,11 @@
 Welcome to the BookBazar wiki!
 
 # Equipe
-- Guilherme Cavalcanti
-- Kathelleen Pessoa
-- Lucas Lopes
-- Mário Filho
-- Rafael Rebelo
+- [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01)
+- [Kathelleen Pessoa](https://github.com/KathelleenV)
+- [Lucas Lopes](https://github.com/ljmlopes)
+- [Mário Filho](https://github.com/MarioGSF)
+- [Rafael Rebelo](https://github.com/Rafaelnlr88)
 
 # Documentação do Projeto
 - [[Especificação dos Requisitos de Software|https://drive.google.com/file/d/1mcRXxGhonMjy-dFjwMK1g-gN0dtA84Yl/view?usp=sharing]]
