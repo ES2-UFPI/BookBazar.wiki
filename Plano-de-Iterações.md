@@ -1,5 +1,5 @@
 # Atalhos
-- [1º Iteração](https://github.com/ES2-UFPI/BookBazar/wiki/Plano-de-Itera%C3%A7%C3%B5es/_edit#1%C2%BA-itera%C3%A7%C3%A3o)
+- [1º Iteração](https://github.com/ES2-UFPI/BookBazar/wiki/Plano-de-Itera%C3%A7%C3%B5es)
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator |
