@@ -13,7 +13,7 @@
 | --------- | ----- |
 | Data de Início | 14/05/2024 |
 | Data de Término | 28/05/2024 |
-| Total de Pontos | 30 |
+| Total de Pontos | 28 |
 | Duração | 14 dias |
 | Líder | [Lucas Lopes](https://github.com/ljmlopes) |
 
