@@ -5,7 +5,7 @@
 | Data | Versão | Descrição | Ator |
 | ---- | ------ | --------- | ---- |
 | 13/05/2024 | 0.1 | Sprint 1: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
-| 28/05/2024 | 0.2 | Sprint 1: Avaliação de desempenho | [Lucas José](https://github.com/ljmlopes) |
+| 28/05/2024 | 0.2 | Sprint 1: Avaliação de desempenho | [Lucas Lopes](https://github.com/ljmlopes) |
 
 # 1º Iteração
 ## Informações do Sprint
