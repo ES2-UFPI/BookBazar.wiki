@@ -43,8 +43,8 @@
 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. | 1.1 |
 | [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. | 1.1 |
 | [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. | 1.1 |
-| [Mário Filho](https://github.com/MarioGSF) | Não executou com êxito as atividades propostas. | 0.8 |
-| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não executou com êxito as atividades propostas. | 0.9 |
+| [Mário Filho](https://github.com/MarioGSF) | Não conseguiu executar com êxito as atividades propostas. | 0.8 |
+| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não conseguiu executar com êxito as atividades propostas. | 0.9 |
 
 ## Sprint Review
 ### Planejado
