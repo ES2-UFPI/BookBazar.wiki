@@ -62,9 +62,12 @@
 
 ## Sprint Retrospective
 ### Problemas
- - 
+ - Algumas issues não foram bem definidas
+ - Algumas tecnologias ainda em processo de aprendizagem
+ - Issue mais relevante da sprint não foi entregue
 ### Ações
- - 
+ - Definir melhor as issues
+ - Resolver primeiro as issues mais relevantes
 
 
  
