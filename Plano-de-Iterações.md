@@ -78,7 +78,7 @@
 | --------- | ----- |
 | Data de Início | 09/07/2024 |
 | Data de Término | 23/07/2024 |
-| Total de Pontos | ... |
+| Total de Pontos | 48 |
 | Duração | 14 dias |
 | Líder | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 
@@ -96,13 +96,13 @@
 | ------------ | ------ | ------ | ------ | ----------- | ---------- |
 | PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização | [#5](https://github.com/ES2-UFPI/BookBazar/issues/5), [#6](https://github.com/ES2-UFPI/BookBazar/issues/6) | 8 | Backend: [Lucas Lopes](https://github.com/ljmlopes) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
 | PB-4: Escolha de um anúncio | Criar tela de visualização de anúncio | [#12](https://github.com/ES2-UFPI/BookBazar/issues/12) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-5: Realização da compra do livro | Adicionar compra do livro |  | 5 | Backend: [Lucas Lopes](https://github.com/ljmlopes) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-6: Chat entre usuários | Comunicação entre usuários |  | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
-| PB-7: Seção de comentários | Realizar comentários nos livros |  | 5 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-8: Visualização de perfil | Criar tela de visualização de perfil |  | 3 | Backend: [Rafael Rebelo](https://github.com/Rafaelnlr88) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
-| PB-9: Gerenciar perfil | Alteração de dados do usuário |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
-| PB-10: Cadastro de usuário | Cadastrar usuário |  | 2 | Backend: [Rafael Rebelo](https://github.com/Rafaelnlr88) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-11: Autenticação de usuário | Autenticar usuário |  | 2 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-5: Realização da compra do livro | Adicionar compra do livro | [#34](https://github.com/ES2-UFPI/BookBazar/issues/34), [#35](https://github.com/ES2-UFPI/BookBazar/issues/35) | 8 | Backend: [Lucas Lopes](https://github.com/ljmlopes) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-6: Chat entre usuários | Comunicação entre usuários | [#36](https://github.com/ES2-UFPI/BookBazar/issues/36), [#37](https://github.com/ES2-UFPI/BookBazar/issues/37), [#38](https://github.com/ES2-UFPI/BookBazar/issues/38), [#39](https://github.com/ES2-UFPI/BookBazar/issues/39) | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-7: Seção de comentários | Realizar comentários nos livros | [#40](https://github.com/ES2-UFPI/BookBazar/issues/40), [#41](https://github.com/ES2-UFPI/BookBazar/issues/41) | 5 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-8: Visualização de perfil | Visualização de perfil | [#42](https://github.com/ES2-UFPI/BookBazar/issues/42), [#43](https://github.com/ES2-UFPI/BookBazar/issues/43), [#45](https://github.com/ES2-UFPI/BookBazar/issues/45), [#55](https://github.com/ES2-UFPI/BookBazar/issues/55) | 3 | Backend: [Rafael Rebelo](https://github.com/Rafaelnlr88) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-9: Gerenciar perfil | Alterar dados do usuário | [#50](https://github.com/ES2-UFPI/BookBazar/issues/50), [#56](https://github.com/ES2-UFPI/BookBazar/issues/56) | 2 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-10: Cadastro de usuário | Cadastrar usuário | [#46](https://github.com/ES2-UFPI/BookBazar/issues/46), [#47](https://github.com/ES2-UFPI/BookBazar/issues/47) | 3 | Backend: [Rafael Rebelo](https://github.com/Rafaelnlr88) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-11: Autenticação de usuário | Autenticar usuário | [#48](https://github.com/ES2-UFPI/BookBazar/issues/48), [#49](https://github.com/ES2-UFPI/BookBazar/issues/49) | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
 
 ## Avaliação do Desempenho
 | Membros | Desempenho | Avaliação |
@@ -115,7 +115,15 @@
 
 ## Sprint Review
 ### Planejado
- - 
+ - Pesquisar livro por localização: Exibir livros de acordo com a localização do usuário;
+ - Escolha de um anúncio: Tela de visualização do anúncio do livro escolhido;
+ - Realização da compra do livro: Realizar todo o processo para a conclusão de uma compra;
+ - Chat entre usuários: Realizar todo o processo para o envio e recebimento de mensagens entre usuários;
+ - Seção de comentários: Fazer comentários e ou perguntas nos livros anunciados;
+ - Visualização de perfil: Visualizar o perfil do usuário logado e vendedor;
+ - Gerenciar perfil: Gerenciar/Alterar o perfil do usuário logado;
+ - Cadastro de usuário: O usuário poderá realizar o seu cadastro no aplicativo, informando todas as suas informações pertinentes;
+ - Autenticação de usuário: Autenticar o usuário no login.
 
 ### Implementado
  - 
