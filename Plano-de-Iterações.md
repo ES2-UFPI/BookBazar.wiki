@@ -1,11 +1,13 @@
 # Atalhos
 - [1º Iteração](https://github.com/ES2-UFPI/BookBazar/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
+- [2º Iteração](https://github.com/ES2-UFPI/BookBazar/wiki/Plano-de-Itera%C3%A7%C3%B5es/#2%C2%BA-itera%C3%A7%C3%A3o)
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator |
 | ---- | ------ | --------- | ---- |
 | 13/05/2024 | 0.1 | Sprint 1: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 | 28/05/2024 | 0.2 | Sprint 1: Avaliação de desempenho | [Lucas Lopes](https://github.com/ljmlopes) |
+| 08/07/2024 | 0.3 | Sprint 2: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 
 # 1º Iteração
 ## Informações do Sprint
@@ -55,19 +57,72 @@
  - Escolha de um anúncio: Selecionar um livro e visualizar página de anúncio do livro escolhido.
 
 ### Implementado
- - Criação de anúncio de livro
- - Persistência de anúncios no banco de dados
- - Pesquisa de livro com e sem filtro
- - Recuperação de anúncios do banco de dados
+ - Criação de anúncio de livro;
+ - Persistência de anúncios no banco de dados;
+ - Pesquisa de livro com e sem filtro;
+ - Recuperação de anúncios do banco de dados.
 
 ## Sprint Retrospective
 ### Problemas
- - Algumas issues não foram bem definidas
- - Algumas tecnologias ainda em processo de aprendizagem
- - Issue mais relevante da sprint não foi entregue
+ - Algumas issues não foram bem definidas;
+ - Algumas tecnologias ainda em processo de aprendizagem;
+ - Issue mais relevante da sprint não foi entregue.
+
 ### Ações
- - Definir melhor as issues
- - Resolver primeiro as issues mais relevantes
+ - Definir melhor as issues;
+ - Resolver primeiro as issues mais relevantes.
 
+# 2º Iteração
+## Informações do Sprint
+| Descrição | Valor |
+| --------- | ----- |
+| Data de Início | 09/07/2024 |
+| Data de Término | 23/07/2024 |
+| Total de Pontos | ... |
+| Duração | 14 dias |
+| Líder | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 
- 
+## Papéis
+| Papel| Nome |
+| --------- | ----- |
+| Desenvolvedor e Avaliador | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) |
+| Desenvolvedor e Avaliador | [Kathelleen Pessoa](https://github.com/KathelleenV) |
+| Desenvolvedor e Avaliador | [Lucas Lopes](https://github.com/ljmlopes) |
+| Desenvolvedor e Avaliador | [Mário Filho](https://github.com/MarioGSF) |
+| Desenvolvedor e Avaliador | [Rafael Rebelo](https://github.com/Rafaelnlr88) |
+
+## História Planejada do Sprint
+| Backlog Item | Tarefa | Issues | Pontos | Responsável | Finalizada |
+| ------------ | ------ | ------ | ------ | ----------- | ---------- |
+| PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização | [#5](https://github.com/ES2-UFPI/BookBazar/issues/5), [#6](https://github.com/ES2-UFPI/BookBazar/issues/6) | 8 | Backend: [Lucas Lopes](https://github.com/ljmlopes) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-4: Escolha de um anúncio | Criar tela de visualização de anúncio | [#12](https://github.com/ES2-UFPI/BookBazar/issues/12) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-5: Realização da compra do livro | Adicionar compra do livro |  | 5 | Backend: [Lucas Lopes](https://github.com/ljmlopes) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-6: Chat entre usuários | Comunicação entre usuários |  | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-7: Seção de comentários | Realizar comentários nos livros |  | 5 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-8: Visualização de perfil | Criar tela de visualização de perfil |  | 3 | Backend: [Rafael Rebelo](https://github.com/Rafaelnlr88) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-9: Gerenciar perfil | Alteração de dados do usuário |  | 3 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-10: Cadastro de usuário | Cadastrar usuário |  | 2 | Backend: [Rafael Rebelo](https://github.com/Rafaelnlr88) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-11: Autenticação de usuário | Autenticar usuário |  | 2 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+
+## Avaliação do Desempenho
+| Membros | Desempenho | Avaliação |
+| ------- | ---------- | --------- |
+| [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. |  |
+| [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. |  |
+| [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. |  |
+| [Mário Filho](https://github.com/MarioGSF) | Executou com êxito as atividades propostas. |  |
+| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Executou com êxito as atividades propostas. |  |
+
+## Sprint Review
+### Planejado
+ - 
+
+### Implementado
+ - 
+
+## Sprint Retrospective
+### Problemas
+ - 
+
+### Ações
+ - 
