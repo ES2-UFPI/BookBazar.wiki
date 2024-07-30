@@ -98,7 +98,7 @@
 | PB-2: Pesquisar livro por localização | Adicionar busca por geolocalização | [#5](https://github.com/ES2-UFPI/BookBazar/issues/5), [#6](https://github.com/ES2-UFPI/BookBazar/issues/6) | 8 | Backend: [Lucas Lopes](https://github.com/ljmlopes) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
 | PB-4: Escolha de um anúncio | Criar tela de visualização de anúncio | [#12](https://github.com/ES2-UFPI/BookBazar/issues/12) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [x] </li> |
 | PB-5: Realização da compra do livro | Adicionar compra do livro | [#34](https://github.com/ES2-UFPI/BookBazar/issues/34), [#35](https://github.com/ES2-UFPI/BookBazar/issues/35) | 8 | Backend: [Lucas Lopes](https://github.com/ljmlopes) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-6: Chat entre usuários | Comunicação entre usuários | [#36](https://github.com/ES2-UFPI/BookBazar/issues/36), [#37](https://github.com/ES2-UFPI/BookBazar/issues/37), [#38](https://github.com/ES2-UFPI/BookBazar/issues/38), [#39](https://github.com/ES2-UFPI/BookBazar/issues/39) | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
+| PB-6: Chat entre usuários | Comunicação entre usuários | [#36](https://github.com/ES2-UFPI/BookBazar/issues/36), [#37](https://github.com/ES2-UFPI/BookBazar/issues/37), [#38](https://github.com/ES2-UFPI/BookBazar/issues/38), [#39](https://github.com/ES2-UFPI/BookBazar/issues/39) | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
 | PB-7: Seção de comentários | Realizar comentários nos livros | [#40](https://github.com/ES2-UFPI/BookBazar/issues/40), [#41](https://github.com/ES2-UFPI/BookBazar/issues/41) | 5 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [x] </li> |
 | PB-8: Visualização de perfil | Visualização de perfil | [#42](https://github.com/ES2-UFPI/BookBazar/issues/42), [#55](https://github.com/ES2-UFPI/BookBazar/issues/55) | 3 | Backend: [Rafael Rebelo](https://github.com/Rafaelnlr88) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
 | PB-9: Gerenciar perfil | Alterar dados do usuário | [#50](https://github.com/ES2-UFPI/BookBazar/issues/50), [#55](https://github.com/ES2-UFPI/BookBazar/issues/55) | 2 | Backend: [Mário Filho](https://github.com/MarioGSF) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
@@ -108,11 +108,11 @@
 ## Avaliação do Desempenho
 | Membros | Desempenho | Avaliação |
 | ------- | ---------- | --------- |
-| [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. | 1.6 |
-| [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. | 1.6 |
-| [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. | 1.6 |
+| [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. | 1.66 |
+| [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. | 1.66 |
+| [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. | 1.66 |
 | [Mário Filho](https://github.com/MarioGSF) | Não executou nenhuma das atividades propostas. | 0.0 |
-| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não executou nenhuma das atividades propostas. | 0.2 |
+| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não executou nenhuma das atividades propostas. | 0.0 |
 
 ## Sprint Review
 ### Planejado
@@ -129,7 +129,7 @@
 ### Implementado
  - Busca de anúncio de livro por localização;
  - Tela de visualização do anúncio do livro escolhido;
- - Chat entre usuários;
+ - Chat entre usuários a lógica do backend foi implementado;
  - Seção de comentários inserido na tela de visualização do anúncio;
  - Visualização de perfil a lógica do backend foi inserido;
  - Gerenciar perfil a lógica do backend foi inserido para Gerenciar/Alterar o perfil do usuário logado;
