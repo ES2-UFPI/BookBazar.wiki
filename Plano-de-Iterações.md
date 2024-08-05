@@ -1,6 +1,7 @@
 # Atalhos
 - [1º Iteração](https://github.com/ES2-UFPI/BookBazar/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
 - [2º Iteração](https://github.com/ES2-UFPI/BookBazar/wiki/Plano-de-Itera%C3%A7%C3%B5es/#2%C2%BA-itera%C3%A7%C3%A3o)
+- [3° Iteração](https://github.com/ES2-UFPI/BookBazar/wiki/Plano-de-Itera%C3%A7%C3%B5es/#3%C2%BA-itera%C3%A7%C3%A3o)
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator |
@@ -9,6 +10,7 @@
 | 28/05/2024 | 0.2 | Sprint 1: Avaliação de desempenho | [Lucas Lopes](https://github.com/ljmlopes) |
 | 08/07/2024 | 0.3 | Sprint 2: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 | 23/07/2024 | 0.4 | Sprint 2: Avaliação de desempenho | [Kathelleen Pessoa](https://github.com/KathelleenV) |
+| 01/08/2024 | 0.5 | Sprint 3 Final: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 
 # 1º Iteração
 ## Informações do Sprint
@@ -135,6 +137,66 @@
  - Gerenciar perfil a lógica do backend foi inserido para Gerenciar/Alterar o perfil do usuário logado;
  - Cadastro de usuário;
  - Autenticação do login de usuário.
+
+## Sprint Retrospective
+### Problemas
+ - Falta de Proatividade: Alguns membros da equipe não foram proativos na identificação e resolução de problemas, esperando sempre que outras pessoas tomassem a iniciativa;
+ - Falta de Responsabilidade: Houve casos de membros que não assumiram a responsabilidade por suas tarefas e entregas, atribuindo falhas e atrasos a fatores externos;
+ - Comprometimento Inconsistente: Houve uma inconsistência no nível de comprometimento, onde alguns membros se dedicaram intensamente enquanto outros se mantiveram alheios aos objetivos da Sprint 2;
+ - Houve atraso significativo na entrega das issues: Causando um replanejamento das atividades e redistribuição de tarefas entre os membros restantes, no decorrer da Sprint 2.
+
+### Ações
+ - Reuniões de Alinhamento: Realizar reuniões de alinhamento para discutir expectativas, responsabilidades e o impacto do trabalho de cada membro na entrega geral;
+ - Feedback Regular: Proporcionar feedback contínuo sobre o desempenho e comportamento dos membros da equipe, destacando as áreas de melhoria necessárias.
+
+# 3º Iteração
+## Informações do Sprint
+| Descrição | Valor |
+| --------- | ----- |
+| Data de Início | 01/08/2024 |
+| Data de Término | 08/08/2024 |
+| Total de Pontos | 38 |
+| Duração | 7 dias |
+| Líder | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) |
+
+## Papéis
+| Papel| Nome |
+| --------- | ----- |
+| Desenvolvedor e Avaliador | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) |
+| Desenvolvedor e Avaliador | [Kathelleen Pessoa](https://github.com/KathelleenV) |
+| Desenvolvedor e Avaliador | [Lucas Lopes](https://github.com/ljmlopes) |
+
+## História Planejada do Sprint
+| Backlog Item | Tarefa | Issues | Pontos | Responsável | Finalizada |
+| ------------ | ------ | ------ | ------ | ----------- | ---------- |
+| PB-6: Chat entre usuários | Comunicação entre usuários | [#36](https://github.com/ES2-UFPI/BookBazar/issues/36), [#37](https://github.com/ES2-UFPI/BookBazar/issues/37), [#38](https://github.com/ES2-UFPI/BookBazar/issues/38), [#39](https://github.com/ES2-UFPI/BookBazar/issues/39) | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-8: Visualização de perfil | Tela de visualização de perfil | [#55](https://github.com/ES2-UFPI/BookBazar/issues/55) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-19: Padrão de projeto | Proxy de Proteção | [#92](https://github.com/ES2-UFPI/BookBazar/issues/92) | 3 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-19: Padrão de projeto | Observer | [#93](https://github.com/ES2-UFPI/BookBazar/issues/93) | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] </li> |
+| PB-20: Teste | Teste unitário | [#94](https://github.com/ES2-UFPI/BookBazar/issues/94) | 2 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] </li> |
+| PB-20: Teste | Teste unitário | [#95](https://github.com/ES2-UFPI/BookBazar/issues/95) | 2 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-20: Teste | Teste unitário | [#96](https://github.com/ES2-UFPI/BookBazar/issues/96) | 2 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-21: Refactoring | Refactoring | [#97](https://github.com/ES2-UFPI/BookBazar/issues/97) | 3 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] </li> |
+| PB-21: Refactoring | Refactoring | [#98](https://github.com/ES2-UFPI/BookBazar/issues/98) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
+| PB-21: Refactoring | Refactoring | [#99](https://github.com/ES2-UFPI/BookBazar/issues/99) | 3 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+
+## Avaliação do Desempenho
+| Membros | Desempenho | Avaliação |
+| ------- | ---------- | --------- |
+| [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. |  |
+| [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. |  |
+| [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. |  |
+
+## Sprint Review
+### Planejado
+ - Chat entre usuários: Realizar todo o processo para o envio e recebimento de mensagens entre usuários;
+ - Visualização de perfil: Tela de visualizar o perfil do usuário logado e vendedor;
+ - Padrão de projeto: Proxy de Proteção no cadastro de usuário e Observer sempre que tiver um comentário em um livro o vendedor recebe uma notificação;
+ - Teste: Inclusão de testes unitários na aplicação;
+ - Refactoring: Refatoração da aplicação para melhora a legibilidade e a manutenção do código.
+
+### Implementado
+ - 
 
 ## Sprint Retrospective
 ### Problemas
