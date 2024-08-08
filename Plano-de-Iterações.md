@@ -189,8 +189,8 @@
 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. |  |
 | [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. |  |
 | [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. |  |
-| [Mário Filho](https://github.com/MarioGSF) | Não participou. |  |
-| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não participou. |  |
+| [Mário Filho](https://github.com/MarioGSF) | Não participou. | 0.0 |
+| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não participou. | 0.0 |
 
 ## Sprint Review
 ### Planejado
