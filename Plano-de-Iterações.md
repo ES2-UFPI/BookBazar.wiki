@@ -186,9 +186,9 @@
 ## Avaliação do Desempenho
 | Membros | Desempenho | Avaliação |
 | ------- | ---------- | --------- |
-| [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. |  |
-| [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. |  |
-| [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. |  |
+| [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. | 1.5 |
+| [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. | 1.75 |
+| [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. | 1.75 |
 | [Mário Filho](https://github.com/MarioGSF) | Não participou. | 0.0 |
 | [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não participou. | 0.0 |
 
