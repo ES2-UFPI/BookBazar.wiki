@@ -178,7 +178,7 @@
 | PB-19: Padrão de projeto | Observer | [#93](https://github.com/ES2-UFPI/BookBazar/issues/93) | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] </li> |
 | PB-20: Teste | Teste unitário | [#94](https://github.com/ES2-UFPI/BookBazar/issues/94) | 2 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [x] </li> |
 | PB-20: Teste | Teste unitário | [#95](https://github.com/ES2-UFPI/BookBazar/issues/95) | 2 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [x] </li> |
-| PB-20: Teste | Teste unitário | [#96](https://github.com/ES2-UFPI/BookBazar/issues/96) | 2 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
+| PB-20: Teste | Teste unitário | [#109](https://github.com/ES2-UFPI/BookBazar/issues/96) | 2 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
 | PB-21: Refactoring | Refactoring | [#97](https://github.com/ES2-UFPI/BookBazar/issues/97) | 3 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [x] </li> |
 | PB-21: Refactoring | Refactoring | [#98](https://github.com/ES2-UFPI/BookBazar/issues/98) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [x] </li> |
 | PB-21: Refactoring | Refactoring | [#99](https://github.com/ES2-UFPI/BookBazar/issues/99) | 3 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
