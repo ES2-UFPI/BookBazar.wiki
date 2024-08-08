@@ -11,6 +11,7 @@
 | 08/07/2024 | 0.3 | Sprint 2: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 | 23/07/2024 | 0.4 | Sprint 2: Avaliação de desempenho | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 | 01/08/2024 | 0.5 | Sprint 3 Final: Planejamento | [Kathelleen Pessoa](https://github.com/KathelleenV) |
+| 08/08/2024 | 0.6 | Sprint 3 Final: Avaliação de desempenho | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) |
 
 # 1º Iteração
 ## Informações do Sprint
@@ -165,20 +166,22 @@
 | Desenvolvedor e Avaliador | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) |
 | Desenvolvedor e Avaliador | [Kathelleen Pessoa](https://github.com/KathelleenV) |
 | Desenvolvedor e Avaliador | [Lucas Lopes](https://github.com/ljmlopes) |
+| Desenvolvedor e Avaliador | [Mário Filho](https://github.com/MarioGSF) |
+| Desenvolvedor e Avaliador | [Rafael Rebelo](https://github.com/Rafaelnlr88) |
 
 ## História Planejada do Sprint
 | Backlog Item | Tarefa | Issues | Pontos | Responsável | Finalizada |
 | ------------ | ------ | ------ | ------ | ----------- | ---------- |
-| PB-6: Chat entre usuários | Comunicação entre usuários | [#36](https://github.com/ES2-UFPI/BookBazar/issues/36), [#37](https://github.com/ES2-UFPI/BookBazar/issues/37), [#38](https://github.com/ES2-UFPI/BookBazar/issues/38), [#39](https://github.com/ES2-UFPI/BookBazar/issues/39) | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
-| PB-8: Visualização de perfil | Tela de visualização de perfil | [#55](https://github.com/ES2-UFPI/BookBazar/issues/55) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-19: Padrão de projeto | Proxy de Proteção | [#92](https://github.com/ES2-UFPI/BookBazar/issues/92) | 3 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-6: Chat entre usuários | Comunicação entre usuários | [#36](https://github.com/ES2-UFPI/BookBazar/issues/36), [#37](https://github.com/ES2-UFPI/BookBazar/issues/37), [#38](https://github.com/ES2-UFPI/BookBazar/issues/38), [#39](https://github.com/ES2-UFPI/BookBazar/issues/39) | 13 | Backend: [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) e Frontend: [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
+| PB-8: Visualização de perfil | Tela de visualização de perfil | [#55](https://github.com/ES2-UFPI/BookBazar/issues/55) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [x] </li> |
+| PB-19: Padrão de projeto | Proxy de Proteção | [#92](https://github.com/ES2-UFPI/BookBazar/issues/92) | 3 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
 | PB-19: Padrão de projeto | Observer | [#93](https://github.com/ES2-UFPI/BookBazar/issues/93) | 4 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] </li> |
-| PB-20: Teste | Teste unitário | [#94](https://github.com/ES2-UFPI/BookBazar/issues/94) | 2 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] </li> |
-| PB-20: Teste | Teste unitário | [#95](https://github.com/ES2-UFPI/BookBazar/issues/95) | 2 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-20: Teste | Teste unitário | [#96](https://github.com/ES2-UFPI/BookBazar/issues/96) | 2 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
-| PB-21: Refactoring | Refactoring | [#97](https://github.com/ES2-UFPI/BookBazar/issues/97) | 3 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [ ] </li> |
-| PB-21: Refactoring | Refactoring | [#98](https://github.com/ES2-UFPI/BookBazar/issues/98) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [ ] </li> |
-| PB-21: Refactoring | Refactoring | [#99](https://github.com/ES2-UFPI/BookBazar/issues/99) | 3 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [ ] </li> |
+| PB-20: Teste | Teste unitário | [#94](https://github.com/ES2-UFPI/BookBazar/issues/94) | 2 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [x] </li> |
+| PB-20: Teste | Teste unitário | [#95](https://github.com/ES2-UFPI/BookBazar/issues/95) | 2 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [x] </li> |
+| PB-20: Teste | Teste unitário | [#96](https://github.com/ES2-UFPI/BookBazar/issues/96) | 2 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
+| PB-21: Refactoring | Refactoring | [#97](https://github.com/ES2-UFPI/BookBazar/issues/97) | 3 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | <ul><li>- [x] </li> |
+| PB-21: Refactoring | Refactoring | [#98](https://github.com/ES2-UFPI/BookBazar/issues/98) | 3 | [Kathelleen Pessoa](https://github.com/KathelleenV) | <ul><li>- [x] </li> |
+| PB-21: Refactoring | Refactoring | [#99](https://github.com/ES2-UFPI/BookBazar/issues/99) | 3 | [Lucas Lopes](https://github.com/ljmlopes) | <ul><li>- [x] </li> |
 
 ## Avaliação do Desempenho
 | Membros | Desempenho | Avaliação |
@@ -186,21 +189,32 @@
 | [Guilherme Cavalcanti](https://github.com/GuiCavalcanti01) | Executou com êxito as atividades propostas. |  |
 | [Kathelleen Pessoa](https://github.com/KathelleenV) | Executou com êxito as atividades propostas. |  |
 | [Lucas Lopes](https://github.com/ljmlopes) | Executou com êxito as atividades propostas. |  |
+| [Mário Filho](https://github.com/MarioGSF) | Não participou. |  |
+| [Rafael Rebelo](https://github.com/Rafaelnlr88) | Não participou. |  |
 
 ## Sprint Review
 ### Planejado
  - Chat entre usuários: Realizar todo o processo para o envio e recebimento de mensagens entre usuários;
  - Visualização de perfil: Tela de visualizar o perfil do usuário logado e vendedor;
- - Padrão de projeto: Proxy de Proteção no cadastro de usuário e Observer sempre que tiver um comentário em um livro o vendedor recebe uma notificação;
+ - Padrão de projeto: Proxy de Proteção no login de usuário e Observer sempre que tiver um comentário em um livro o vendedor recebe uma notificação;
  - Teste: Inclusão de testes unitários na aplicação;
  - Refactoring: Refatoração da aplicação para melhora a legibilidade e a manutenção do código.
 
 ### Implementado
- - 
+ - Chat entre usuario;
+ - Tela de visualização de perfil;
+ - Padrão de projeto: Proxy de proteção no login do usuário;
+ - Testes Unitários;
+ - Refatoração para melhorar a legibilidade e a manutenção do código.
+
+### Observação
+ - Vinculação do programador a issue está na história da sprint, clicando na issue você poderá visualizar os comentários referente aos testes unitários, refatoração e padrão de projeto com seu uso.
 
 ## Sprint Retrospective
 ### Problemas
- - 
+ - Integração de Bibliotecas: Houve dificuldades em integrar novas funcionalidades, por causa da dependência das bibliotecas já referenciadas;
+ - Planejamento e Estimativa de Tempo: A estimativa inicial do tempo necessário para completar as tarefas foi insuficiente para concluir completamente a Sprint 3 Final.
 
 ### Ações
- - 
+ - Definir um plano para gerenciar melhor as dependências dentro do projeto;
+ - Estudar melhores estimativas de tempo para conseguir finalizar todas as tarefas, dentro da Sprint.
